@@ -3,7 +3,7 @@ The Debian packaging for LibreTime uses `git-buildpackage`. `git-buildpackage` h
 The branch structure of the repo is the following:
 
  * `master` - The currently released package in Debian unstable
- * `debian/sid` - The work-in-progress packaging for the next release of LibreTime
+ * `ubuntu/xenial` - the working Ubuntu Xenial package which does not follow Debian policy
  * `upstream` - The upstream source from LibreTime/libretime
  * `pristine-tar` - the tar ball builds of the upstream source
 
