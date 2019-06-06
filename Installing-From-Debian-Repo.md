@@ -2,7 +2,7 @@ Note - This is still a WIP and reflects the instructions for installing from Deb
 
 ````bash
 $ sudo apt install libretime libretime-apache2 postgresql
-$ sudo -u postgres psql -d postgres -tAc "CREATE USER libretime with ENCRYPTED PASSWORD 'mypassword'"
+$ sudo -u postgres psql -d postgres -tAc "CREATE USER libretime with ENCRYPTED PASSWORD 'mypassword';"
 $ sudo -u postgres psql -d postgres -tAc "ALTER USER libretime CREATEDB;"
 # By default it uses a self-signed certificate. This details creating one signed by Let's Encrypt
 # and adding it to the libretime site.
