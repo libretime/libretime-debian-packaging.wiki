@@ -4,6 +4,8 @@ Note - This is still a WIP and reflects the instructions for installing from Deb
 $ sudo apt install libretime libretime-apache2 postgresql postgresql-client
 $ sudo -u postgres psql -d postgres -tAc "CREATE USER libretime with ENCRYPTED PASSWORD 'mypassword';"
 $ sudo -u postgres psql -d postgres -tAc "ALTER USER libretime CREATEDB;"
+$ sudo mkdir /srv/airtime/stor
+$ sudo chown -R www-data:www-data /srv/airtime/stor
 # By default it uses a self-signed certificate. This details creating one signed by Let's Encrypt
 # and adding it to the libretime site.
 $ sudo apt install certbot python-certbot-apache
