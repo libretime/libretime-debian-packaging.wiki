@@ -9,7 +9,7 @@ $ sudo -u postgres psql -d postgres -tAc "ALTER USER libretime CREATEDB;"
 $ sudo apt install certbot python-certbot-apache
 $ sudo certbot -d libretime.example.com --apache certonly
 # Edit /etc/libretime/apache2.conf to use the generated certificates
-```
+````
 
 Open https://libretime.example.com in a browser to complete installation
 
